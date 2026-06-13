@@ -28,7 +28,7 @@
     height:8%;
     display:flex;
     flex-direction: row;
-    background-color: blanchedalmond;
+    background-color: orange;
     gap: 20px;
     align-items: center;
 }
