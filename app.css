@@ -1,0 +1,262 @@
+*{
+    margin:0;
+    padding:0;
+}
+.main{
+    width:100vw;
+    height:100vh;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    gap:30px;
+    background-size: cover;
+    background-position: center;
+    transition: background-color 0.5s ease;}
+.main::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background-size: cover;
+    background-position: center;
+    opacity: 0.4; /* Set your desired image opacity here */
+    z-index: -1;   /* Puts it behind your text */
+    transition: background-image 0.5s ease;
+   
+}
+.nav{
+    width:100vw;
+    height:8%;
+    display:flex;
+    flex-direction: row;
+    background-color: blanchedalmond;
+    gap: 20px;
+    align-items: center;
+}
+.nav-items{
+    margin-left: 10px;
+    text-decoration: none; 
+    color: inherit;
+    color: rgb(2, 1, 47);
+}
+.navlogo{
+   margin-left: auto; 
+    margin-right: 20px;
+}
+.weather-icon{
+    font-size: 1.5rem;
+}
+.search {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    padding: 0 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    width: 100%;
+    max-width: 400px;
+}
+
+label {
+    font-weight: bold;
+    color: #02012f;
+    letter-spacing: 1px;
+    font-size: 0.9rem;
+}
+
+.input-group {
+    display: flex;
+    width: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 25px;
+    overflow: hidden; /* Keeps the button/input corners clipped */
+}
+#cityname {
+    flex: 1; /* Takes up all available space */
+    padding: 12px 20px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+button {
+    background-color: #02012f;
+    color: white;
+    border: none;
+    padding: 0 20px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+button:hover {
+    background-color:rgb(227, 164, 68) /* A nice orange to match your logo */
+}
+.showcase{
+    width:100vw;
+    height:80%;
+    display:flex;
+    flex-direction: column;
+    gap:20px;
+    justify-content: center;
+    align-items: center;
+}
+.details{
+    width:80vw;
+    height:100%;
+    display:flex;
+    flex-direction:row;
+    gap:20px;
+
+}
+.detailss{
+    width:50%;
+    height:100%;
+    border:2px solid  #02012f;
+    border-radius: 15%;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+
+}
+.citynamee{
+    font-size: 2rem;
+    color: #02012f;
+}
+.infoo{
+    font-size: 1.5rem;
+    color: #02012f;
+    display:flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap:15px;
+}
+.daynight{
+    height:80%;
+    width:5%;
+    background-color: aliceblue;
+    border:2px solid  #02012f;
+    margin-left: 1150px;
+    border-radius: 15px;
+    display:flex;
+    align-items: center;
+    /* margin-right: 40px; */
+}
+.bttnnnn{
+    height:35px;
+    width:35px;
+    background-color:  rgb(243, 163, 44);
+    border-radius: 50%;
+
+}
+.back{
+    animation-name:animaa;
+    animation-duration:0s;
+     animation-iteration-count:1; 
+    animation-fill-mode: forwards;
+    position: relative;
+}
+@keyframes animaa{
+    from{
+        transform:translateX(100%);
+    }
+    to {
+        transform:translateX(0);
+    }
+}
+.active{
+    animation-name: anima;
+    animation-duration: 0s;
+    animation-iteration-count:1; 
+    animation-fill-mode: forwards;
+    position: relative;
+}
+@keyframes anima {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        /* Moves the ball 300px to the right. 
+           You can also use 100% of the parent container */
+        transform: translateX(100%); 
+    }
+}
+.divbtn{
+    background-color: rgb(76, 182, 248);
+}
+.divvvv{
+     background-color:#02012f;
+}
+/* Dark Mode Styles */
+.dark-mode {
+    background-color: #1a1a2e; /* Darker background */
+    color: #e0e0e0;
+    transition: background-color 5s ease
+}
+
+/* Overriding specific elements when dark-mode is active */
+.dark-mode .main {
+    background-color: #1a1a2e;
+     /* transition: background-color 5s ease; */
+    
+}
+
+.dark-mode .nav {
+    background-color: #0f0f1b;
+}
+
+.dark-mode .nav-items {
+    color:#fda015
+}
+
+.dark-mode .detailss {
+    border-color: #f3a32c;
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.dark-mode .citynamee, 
+.dark-mode .infoo, 
+.dark-mode label,
+.dark-mode .detailss h1 {
+    color: #ffffff;
+}
+
+.dark-mode #cityname {
+    background-color: #252545;
+    color: white;
+}
+
+.dark-mode .daynight {
+    background-color: #333;
+    border-color: #f3a32c;
+}
+.dark-mode .clas{
+    color:rgb(249, 249, 250);
+    background-color: #2a2a48;
+}
+.clas{
+    height:75%;
+    width:40%;
+    background-color: #faf2ea;
+    border: 2px solid rgb(252, 222, 112) ;
+    border-radius: 15px;
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 1.4rem;
+}
+.HUMIDITYBOXES{
+    display:flex;
+    flex-direction: row;
+    gap:10px;
+    height:80%;
+    width:100%;
+    margin-left: 100px;
+    margin-top:50px;
+}
+.showw{
+    font-size: 1.8rem;
+    font-weight: 2px;
+}

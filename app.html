@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <div class="main">
+        <div class="nav">
+            
+            <a href="#" class="nav-items">ABOUT</a>
+            <a href="#" class="nav-items">INFO</a>
+            <div class="daynight"><div class="bttnnnn"><button></button></div></div>
+            <div class="navlogo"><i class="fa-solid fa-cloud-bolt weather-icon"></i></div> 
+        </div>
+        <div class="search">
+    <form>
+        <label for="cityname">ENTER THE CITY NAME:</label>
+        <div class="input-group">
+            <input id="cityname" type="text" placeholder="e.g. Bengaluru...">
+            <button id="btnn" type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+        </div>
+    </form>
+</div>
+<div class="showcase">
+    <div class="citynamee">BENGALURU</div>
+    <div class="details">
+       <div class="temp detailss">
+    <h1>TEMPERATURE</h1>
+    <div class="infoo">
+        <p>feelslike:<span id="feelslike-val"></span></p>
+        <p>temp:<span id="temp-val"></span></p>
+    </div>
+</div>
+   <div class="humidity detailss">
+    <h1>HUMIDITY</h1>
+    <div class="infoo">
+        <p>Humidity: <span id="humidity-val"></span></p>
+        <p>Wind Dir: <span id="wind-dir-val"></span></p>
+    </div>
+    <div class="HUMIDITYBOXES">
+        <div class="humidity clas">HUMIDITY
+            <div class="showhumid showw"></div>
+        </div>
+        <div class="uv clas">UV
+              <div class="showuv showw"></div>
+        </div>
+      
+    </div>
+</div>
+        
+        </div></div>
+    </div>
+    </div>
+</div>
+    <script src="app.js"></script>
+</body>
+</html>
